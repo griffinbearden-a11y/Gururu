@@ -3,16 +3,6 @@
     {
       "script": "assignment-desk",
       "status": "success",
-      "at": "2026-10-31T20:08:23.043Z"
-    },
-    {
-      "script": "ingest-sleeper",
-      "status": "success",
-      "at": "2026-10-31T20:45:26.319Z"
-    },
-    {
-      "script": "assignment-desk",
-      "status": "success",
       "at": "2026-10-31T20:45:27.065Z"
     },
     {
@@ -2499,6 +2489,16 @@
       "script": "mailchimp-welcome",
       "status": "success",
       "at": "2026-12-01T19:17:32.341Z"
+    },
+    {
+      "script": "ingest-sleeper",
+      "status": "success",
+      "at": "2026-12-02T00:38:24.401Z"
+    },
+    {
+      "script": "assignment-desk",
+      "status": "success",
+      "at": "2026-12-02T00:38:24.927Z"
     }
   ]
 }
