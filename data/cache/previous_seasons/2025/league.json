@@ -67,7 +67,6 @@
     "daily_waivers_last_ran": 23
   },
   "avatar": "fc93944d0f8b29f4620cf6940b2fd003",
-  "company_id": null,
   "league_id": "1276238015156473856",
   "shard": 595,
   "season": "2025",
@@ -140,8 +139,9 @@
     "st_ff": 1
   },
   "last_message_id": "1312000429206294528",
-  "draft_id": "1276238015861096448",
+  "company_id": null,
   "last_author_avatar": null,
+  "draft_id": "1276238015861096448",
   "last_author_display_name": "sys",
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
@@ -154,6 +154,8 @@
   "bracket_id": 1304405894825513000,
   "bracket_overrides_id": null,
   "group_id": null,
+  "loser_bracket_id": 1304405894829707300,
+  "loser_bracket_overrides_id": null,
   "roster_positions": [
     "QB",
     "RB",
@@ -171,7 +173,5 @@
     "BN",
     "BN"
   ],
-  "loser_bracket_id": 1304405894829707300,
-  "loser_bracket_overrides_id": null,
   "total_rosters": 12
 }
