@@ -1,11 +1,6 @@
 {
   "entries": [
     {
-      "script": "assignment-desk",
-      "status": "success",
-      "at": "2026-11-07T11:13:19.067Z"
-    },
-    {
       "script": "mailchimp-welcome",
       "status": "success",
       "at": "2026-11-07T16:28:12.450Z"
@@ -2499,6 +2494,11 @@
       "script": "assignment-desk",
       "status": "success",
       "at": "2026-12-13T14:39:00.555Z"
+    },
+    {
+      "script": "mailchimp-welcome",
+      "status": "success",
+      "at": "2026-12-13T17:44:48.587Z"
     }
   ]
 }
