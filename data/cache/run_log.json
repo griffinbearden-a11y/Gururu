@@ -3,16 +3,6 @@
     {
       "script": "ingest-sleeper",
       "status": "success",
-      "at": "2026-11-08T07:36:27.601Z"
-    },
-    {
-      "script": "assignment-desk",
-      "status": "success",
-      "at": "2026-11-08T07:36:28.032Z"
-    },
-    {
-      "script": "ingest-sleeper",
-      "status": "success",
       "at": "2026-11-08T12:22:18.874Z"
     },
     {
@@ -2499,6 +2489,16 @@
       "script": "assignment-desk",
       "status": "success",
       "at": "2026-12-15T09:04:01.346Z"
+    },
+    {
+      "script": "ingest-sleeper",
+      "status": "success",
+      "at": "2026-12-15T09:41:05.896Z"
+    },
+    {
+      "script": "howlin-minute",
+      "status": "success",
+      "at": "2026-12-15T09:41:06.318Z"
     }
   ]
 }
