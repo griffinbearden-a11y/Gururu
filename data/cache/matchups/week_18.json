@@ -25,7 +25,7 @@
     ],
     "roster_id": 1,
     "custom_points": null,
-    "matchup_id": 2,
+    "matchup_id": null,
     "starters": [
       "12524",
       "11583",
@@ -98,7 +98,7 @@
     ],
     "roster_id": 2,
     "custom_points": null,
-    "matchup_id": 2,
+    "matchup_id": null,
     "starters": [
       "4046",
       "11584",
@@ -170,7 +170,7 @@
     ],
     "roster_id": 3,
     "custom_points": null,
-    "matchup_id": 6,
+    "matchup_id": null,
     "starters": [
       "6770",
       "8138",
@@ -243,7 +243,7 @@
     ],
     "roster_id": 4,
     "custom_points": null,
-    "matchup_id": 1,
+    "matchup_id": null,
     "starters": [
       "4984",
       "9753",
@@ -316,7 +316,7 @@
     ],
     "roster_id": 5,
     "custom_points": null,
-    "matchup_id": 3,
+    "matchup_id": null,
     "starters": [
       "3294",
       "8150",
@@ -389,7 +389,7 @@
     ],
     "roster_id": 6,
     "custom_points": null,
-    "matchup_id": 5,
+    "matchup_id": null,
     "starters": [
       "6804",
       "11586",
@@ -461,7 +461,7 @@
     ],
     "roster_id": 7,
     "custom_points": null,
-    "matchup_id": 4,
+    "matchup_id": null,
     "starters": [
       "11560",
       "6790",
@@ -533,7 +533,7 @@
     ],
     "roster_id": 8,
     "custom_points": null,
-    "matchup_id": 5,
+    "matchup_id": null,
     "starters": [
       "8183",
       "5967",
@@ -607,7 +607,7 @@
     ],
     "roster_id": 9,
     "custom_points": null,
-    "matchup_id": 6,
+    "matchup_id": null,
     "starters": [
       "1166",
       "7611",
@@ -678,7 +678,7 @@
     ],
     "roster_id": 10,
     "custom_points": null,
-    "matchup_id": 1,
+    "matchup_id": null,
     "starters": [
       "7523",
       "4034",
@@ -748,7 +748,7 @@
     ],
     "roster_id": 11,
     "custom_points": null,
-    "matchup_id": 3,
+    "matchup_id": null,
     "starters": [
       "9758",
       "11579",
@@ -819,7 +819,7 @@
     ],
     "roster_id": 12,
     "custom_points": null,
-    "matchup_id": 4,
+    "matchup_id": null,
     "starters": [
       "9228",
       "4866",
