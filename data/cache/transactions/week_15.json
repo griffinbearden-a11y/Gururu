@@ -3,6 +3,75 @@
     "status": "complete",
     "type": "free_agent",
     "metadata": null,
+    "created": 1797386225635,
+    "settings": null,
+    "leg": 15,
+    "draft_picks": [],
+    "creator": "1276276639809949696",
+    "transaction_id": "1438745745510400000",
+    "adds": {
+      "13670": 8
+    },
+    "consenter_ids": [
+      8
+    ],
+    "drops": null,
+    "roster_ids": [
+      8
+    ],
+    "status_updated": 1797386225635,
+    "waiver_budget": []
+  },
+  {
+    "status": "complete",
+    "type": "free_agent",
+    "metadata": null,
+    "created": 1797386035483,
+    "settings": null,
+    "leg": 15,
+    "draft_picks": [],
+    "creator": "1276276639809949696",
+    "transaction_id": "1438744947959304192",
+    "adds": {
+      "5854": 8
+    },
+    "consenter_ids": [
+      8
+    ],
+    "drops": null,
+    "roster_ids": [
+      8
+    ],
+    "status_updated": 1797386035483,
+    "waiver_budget": []
+  },
+  {
+    "status": "complete",
+    "type": "free_agent",
+    "metadata": null,
+    "created": 1797385800425,
+    "settings": null,
+    "leg": 15,
+    "draft_picks": [],
+    "creator": "1276276639809949696",
+    "transaction_id": "1438743962050383872",
+    "adds": null,
+    "consenter_ids": [
+      8
+    ],
+    "drops": {
+      "CHI": 8
+    },
+    "roster_ids": [
+      8
+    ],
+    "status_updated": 1797385800425,
+    "waiver_budget": []
+  },
+  {
+    "status": "complete",
+    "type": "free_agent",
+    "metadata": null,
     "created": 1797350274398,
     "settings": null,
     "leg": 15,
@@ -12,10 +81,10 @@
     "adds": {
       "12787": 4
     },
-    "drops": null,
     "consenter_ids": [
       4
     ],
+    "drops": null,
     "roster_ids": [
       4
     ],
@@ -35,12 +104,12 @@
     "adds": {
       "12472": 5
     },
-    "drops": {
-      "4018": 5
-    },
     "consenter_ids": [
       5
     ],
+    "drops": {
+      "4018": 5
+    },
     "roster_ids": [
       5
     ],
@@ -60,12 +129,12 @@
     "adds": {
       "9506": 5
     },
-    "drops": {
-      "4892": 5
-    },
     "consenter_ids": [
       5
     ],
+    "drops": {
+      "4892": 5
+    },
     "roster_ids": [
       5
     ],
@@ -85,12 +154,12 @@
     "adds": {
       "WAS": 2
     },
-    "drops": {
-      "CIN": 2
-    },
     "consenter_ids": [
       2
     ],
+    "drops": {
+      "CIN": 2
+    },
     "roster_ids": [
       2
     ],
