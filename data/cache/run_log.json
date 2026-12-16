@@ -1,11 +1,6 @@
 {
   "entries": [
     {
-      "script": "ingest-sleeper",
-      "status": "success",
-      "at": "2026-11-08T23:41:12.932Z"
-    },
-    {
       "script": "assignment-desk",
       "status": "success",
       "at": "2026-11-08T23:41:13.655Z"
@@ -2499,6 +2494,11 @@
       "script": "assignment-desk",
       "status": "success",
       "at": "2026-12-16T16:27:00.334Z"
+    },
+    {
+      "script": "ingest-nflverse",
+      "status": "success",
+      "at": "2026-12-16T19:43:58.981Z"
     }
   ]
 }
