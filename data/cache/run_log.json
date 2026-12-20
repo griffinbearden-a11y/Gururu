@@ -3,16 +3,6 @@
     {
       "script": "assignment-desk",
       "status": "success",
-      "at": "2026-11-13T20:33:45.345Z"
-    },
-    {
-      "script": "ingest-sleeper",
-      "status": "success",
-      "at": "2026-11-13T21:03:50.041Z"
-    },
-    {
-      "script": "assignment-desk",
-      "status": "success",
       "at": "2026-11-13T21:03:50.563Z"
     },
     {
@@ -2499,6 +2489,16 @@
       "script": "assignment-desk",
       "status": "success",
       "at": "2026-12-20T06:44:38.424Z"
+    },
+    {
+      "script": "ingest-sleeper",
+      "status": "success",
+      "at": "2026-12-20T08:50:34.227Z"
+    },
+    {
+      "script": "assignment-desk",
+      "status": "success",
+      "at": "2026-12-20T08:50:34.910Z"
     }
   ]
 }
