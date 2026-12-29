@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "script": "ingest-sleeper",
-      "status": "success",
-      "at": "2026-11-23T23:32:43.770Z"
-    },
-    {
-      "script": "howlin-minute",
-      "status": "success",
-      "at": "2026-11-23T23:32:44.213Z"
-    },
-    {
       "script": "mailchimp-welcome",
       "status": "success",
       "at": "2026-11-24T00:51:29.396Z"
@@ -2499,6 +2489,16 @@
       "script": "mailchimp-welcome",
       "status": "success",
       "at": "2026-12-29T02:24:44.963Z"
+    },
+    {
+      "script": "ingest-sleeper",
+      "status": "success",
+      "at": "2026-12-29T04:18:02.590Z"
+    },
+    {
+      "script": "assignment-desk",
+      "status": "success",
+      "at": "2026-12-29T04:18:03.172Z"
     }
   ]
 }
