@@ -97,7 +97,7 @@
     ],
     "roster_id": 2,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 2,
     "starters": [
       "4046",
       "6813",
@@ -168,7 +168,7 @@
     ],
     "roster_id": 3,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 1,
     "starters": [
       "6770",
       "8138",
@@ -241,7 +241,7 @@
     ],
     "roster_id": 4,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 4,
     "starters": [
       "4984",
       "12507",
@@ -315,7 +315,7 @@
     ],
     "roster_id": 5,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 1,
     "starters": [
       "3294",
       "9506",
@@ -388,7 +388,7 @@
     ],
     "roster_id": 6,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 4,
     "starters": [
       "6804",
       "11586",
@@ -459,7 +459,7 @@
     ],
     "roster_id": 7,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 5,
     "starters": [
       "11560",
       "6790",
@@ -678,7 +678,7 @@
     ],
     "roster_id": 10,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 2,
     "starters": [
       "7523",
       "4034",
@@ -821,7 +821,7 @@
     ],
     "roster_id": 12,
     "custom_points": null,
-    "matchup_id": null,
+    "matchup_id": 5,
     "starters": [
       "9228",
       "7588",
