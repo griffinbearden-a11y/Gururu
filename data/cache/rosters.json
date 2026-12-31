@@ -122,11 +122,11 @@
       "10236",
       "11564",
       "11584",
-      "11655",
       "12489",
       "12526",
       "13289",
       "13293",
+      "13424",
       "3451",
       "4046",
       "6813",
@@ -153,8 +153,8 @@
       "ppts_decimal": 25,
       "ties": 0,
       "total_moves": 0,
-      "waiver_budget_used": 920,
-      "waiver_position": 11,
+      "waiver_budget_used": 1000,
+      "waiver_position": 12,
       "wins": 12
     },
     "starters": [
@@ -427,7 +427,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 1000,
-      "waiver_position": 12,
+      "waiver_position": 11,
       "wins": 9
     },
     "starters": [
