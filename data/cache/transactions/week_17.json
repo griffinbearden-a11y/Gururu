@@ -12,12 +12,12 @@
     "adds": {
       "13289": 2
     },
-    "consenter_ids": [
-      2
-    ],
     "drops": {
       "1373": 2
     },
+    "consenter_ids": [
+      2
+    ],
     "roster_ids": [
       2
     ],
@@ -37,10 +37,10 @@
     "adds": {
       "6650": 4
     },
+    "drops": null,
     "consenter_ids": [
       4
     ],
-    "drops": null,
     "roster_ids": [
       4
     ],
@@ -58,12 +58,12 @@
     "creator": "1260721394304425984",
     "transaction_id": "1444025298642272256",
     "adds": null,
-    "consenter_ids": [
-      4
-    ],
     "drops": {
       "5119": 4
     },
+    "consenter_ids": [
+      4
+    ],
     "roster_ids": [
       4
     ],
@@ -81,12 +81,12 @@
     "creator": "1276242317644161026",
     "transaction_id": "1444019389178351616",
     "adds": null,
-    "consenter_ids": [
-      3
-    ],
     "drops": {
       "13424": 3
     },
+    "consenter_ids": [
+      3
+    ],
     "roster_ids": [
       3
     ],
@@ -106,12 +106,12 @@
     "adds": {
       "5995": 5
     },
-    "consenter_ids": [
-      5
-    ],
     "drops": {
       "12472": 5
     },
+    "consenter_ids": [
+      5
+    ],
     "roster_ids": [
       5
     ],
@@ -129,12 +129,12 @@
     "creator": "1276266474679336960",
     "transaction_id": "1443983294810062848",
     "adds": null,
-    "consenter_ids": [
-      5
-    ],
     "drops": {
       "11834": 5
     },
+    "consenter_ids": [
+      5
+    ],
     "roster_ids": [
       5
     ],
@@ -154,12 +154,12 @@
     "adds": {
       "13297": 5
     },
-    "consenter_ids": [
-      5
-    ],
     "drops": {
       "4018": 5
     },
+    "consenter_ids": [
+      5
+    ],
     "roster_ids": [
       5
     ],
@@ -179,10 +179,10 @@
     "adds": {
       "1264": 5
     },
+    "drops": null,
     "consenter_ids": [
       5
     ],
-    "drops": null,
     "roster_ids": [
       5
     ],
@@ -202,12 +202,12 @@
     "adds": {
       "BUF": 5
     },
-    "consenter_ids": [
-      5
-    ],
     "drops": {
       "KC": 5
     },
+    "consenter_ids": [
+      5
+    ],
     "roster_ids": [
       5
     ],
